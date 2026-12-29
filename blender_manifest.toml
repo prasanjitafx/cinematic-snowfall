@@ -1,0 +1,13 @@
+schema_version = "1.0.0"
+
+id = "cinematic_snowfall"
+version = "1.0.0"
+name = "Cinematic Snowfall"
+tagline = "Hybrid GeoNodes snowfall with realistic crystal textures"
+maintainer = "Snowfall Studio"
+type = "add-on"
+
+blender_version_min = "5.0.0"
+license = ["SPDX:GPL-3.0-or-later"]
+
+tags = ["3D View", "Physics", "Node", "Render"]
